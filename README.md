@@ -127,7 +127,7 @@
 </picture>
 
 <!-- ACTIVITY:START -->
-- `2026-11-05` · 🔀 Worked on a pull request / 参与拉取请求 · [LinYang-github/team-agent-skills](https://github.com/LinYang-github/team-agent-skills)
+> 暂无近期公开活动 / No recent public GitHub activity.
 <!-- ACTIVITY:END -->
 
 <div align="center">
